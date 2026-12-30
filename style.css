@@ -35,3 +35,25 @@ nav a {
     background-color: #b98aff;
     color:#121212
 }
+.music-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.music-card {
+    transition: 0.3s;
+    border-radius: 10px;
+    width: 180px;
+    padding: 20px 35px;
+    background-color: #131313;
+    color: white;
+}
+.music-card:hover {
+    transform: scale(1.05);
+    background-color: #252525;
+}
+.music-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
