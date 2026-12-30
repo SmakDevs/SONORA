@@ -1,0 +1,37 @@
+body {
+    background-color: black;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav {
+    display: flex;
+    gap: 30px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+.hero {
+    padding: 100px 40px;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 48px;
+}
+.hero p {
+    font-size: 18px;
+    color: #aaaaaa;
+}
+.explore-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    background-color: #b98aff;
+    color:#121212
+}
