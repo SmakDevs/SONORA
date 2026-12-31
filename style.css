@@ -1,6 +1,6 @@
 body {
-    background-color: black;
-    color: aliceblue;
+    background-color: #0D0D12;
+    color: #F5F3FA;
     font-family: Arial, Helvetica, sans-serif;
 }
 header {
@@ -13,7 +13,7 @@ nav {
     gap: 30px;
 }
 nav a {
-    color: white;
+    color: #D8D3E5;
     text-decoration: none;
 }
 .hero {
@@ -25,35 +25,111 @@ nav a {
 }
 .hero p {
     font-size: 18px;
-    color: #aaaaaa;
+    color: #AAA3BA;
 }
 .explore-btn {
     display: inline-block;
     padding: 12px 24px;
     text-decoration: none;
     border-radius: 8px;
-    background-color: #b98aff;
-    color:#121212
+    background-color: #A970FF;
+    color: #121212
 }
 .music-container {
     display: flex;
     gap: 20px;
     flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 20px 0;
 }
 .music-card {
-    transition: 0.3s;
-    border-radius: 10px;
-    width: 180px;
-    padding: 20px 35px;
-    background-color: #131313;
-    color: white;
+    transition: 0.3s ease;
+    border-radius: 12px;
+    width: 280px;
+    padding: 15px;
+    background-color: #191923;
+    color: #F5F3FA;
+    cursor: pointer;
 }
 .music-card:hover {
-    transform: scale(1.05);
-    background-color: #252525;
+    transform: translateY(-6px);
+    background-color: #282536;
 }
 .music-card img {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+    border-radius: 8px;
+}
+.music-card h3 {
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+.music-card p {
+    font-size: 14px;
+    color: #AAA3BA;
+    margin: 0;
+}
+.searchbar {
+    background-color: #1C1B27;
+    color: #F5F3FA;
+    border-radius: 8px;
+    padding: 12px 18px;
+}
+.search {
+    display: flex;
+    justify-content: left;
+    gap: 10px;
+    margin: 40px auto;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+    font-size: 16px;
+}
+.search:focus {
+    border-color: #A970FF;
+}
+.search-btn {
+    border-radius: 8px;
+    border: none;
+    background-color: #A970FF;
+    color: #121212;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.3;
+    font-size: 16px;
+}
+.search-btn:hover {
+    background-color: #C39AFF;
+}
+.music-card audio {
+    width: 100%;
+    margin-top: 12px;
+    display: none;
+}
+.album-art {
+    position: relative;
+}
+.play-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    color: #071B0D;
+    background-color: #1ED760;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.play-btn:hover {
+    transform: scale(1.12);
+    background-color: #45ED7D;
+}
+.play-btn:disabled {
+    background-color: #55515F;
+    color: #AAA3BA;
+    cursor: not-allowed;
 }
